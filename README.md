@@ -1,43 +1,45 @@
-Create a stunning, premium and visually distinctive GitHub Profile README.md for the brand **Yonoor**.
+Create a completely redesigned, premium GitHub Profile README.md for **Yonoor**.
 
-**Design Concept:**
-Dark Luxury × Anime Aesthetic × Modern Developer Identity.
+I will provide a reference image of Gabriel Agreste from Miraculous Ladybug. Use my uploaded image as the main visual reference and integrate it into the README design. Do not replace it with another character or image.
 
-**Visual Identity:**
-- Use a sophisticated black and deep purple color palette.
-- Feature Gabriel Agreste from Miraculous Ladybug as the main visual inspiration.
-- Include a cinematic anime-style banner featuring Gabriel Agreste, with his facial details obscured by shadows.
-- Create an elegant, mysterious and premium atmosphere.
-- Make the design visually balanced and professional.
+### 1. Overall Design
+- Create a luxurious, mysterious and modern aesthetic.
+- Use a deep black, dark purple and violet color palette.
+- Take inspiration from Gabriel Agreste's elegant and mysterious personality.
+- Use subtle purple glowing effects, elegant separators and refined typography.
+- Make the design visually impressive without becoming cluttered.
+- The final result must render correctly on GitHub.
 
-**Header:**
-- Centered presentation.
-- Main title: "Hi 👋, I'm Yonoor"
-- Subtitle: "App Developer | Software Development & Technology"
-- A short, elegant introduction about technology and software development.
+### 2. Main Header
+- Display the Gabriel Agreste image prominently as a profile banner.
+- Add the brand name: **Yonoor**.
+- Main greeting: "Hi 👋, I'm Yonoor".
+- Professional title: "App Developer | Software Development & Technology".
+- Add this tagline: "Technology • Creativity • Innovation".
 
-**About Me:**
+### 3. About Me
+Create a stylish section containing:
 - Passionate about software development and technology.
 - Interested in mobile and web development.
 - Focused on continuous learning and professional growth.
 - Enjoy building useful digital solutions.
 
-**Tech Stack:**
-Display technology icons using skillicons.dev:
+### 4. Tech Stack
+Display a visually attractive, centered row of icons using skillicons.dev.
+
+Technologies:
 Flutter, Dart, Android Studio, Kotlin, Java, HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Git, GitHub and VS Code.
 
-**Layout Requirements:**
-- Use centered sections and elegant separators.
-- Include the Gabriel Agreste artwork prominently without overwhelming the content.
-- Use clean Markdown and supported HTML.
-- Make the README responsive and visually appealing on GitHub.
-- Keep the content concise and professional.
-
-**Restrictions:**
+### 5. Important Restrictions
 - Do not mention personal applications or projects.
 - Do not include contact information.
-- Do not include GitHub statistics.
-- Do not invent experience or achievements.
+- Do not include GitHub statistics or contribution graphs.
+- Do not invent personal achievements or professional experience.
+- Do not use a different character instead of my supplied Gabriel Agreste image.
+- Do not use external images without providing their actual working URLs.
+- Keep the README compatible with GitHub Markdown.
 
-**Final Output:**
-Provide the complete README.md in one Markdown code block, ready to publish on GitHub.
+### 6. Final Output
+Provide the complete README.md in one Markdown code block, ready to copy and publish.
+
+The result should look like a professionally designed personal developer identity, not a generic GitHub template.
