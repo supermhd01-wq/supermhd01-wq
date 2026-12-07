@@ -1,36 +1,43 @@
-<div align="center">
+Create a stunning, premium and visually distinctive GitHub Profile README.md for the brand **Yonoor**.
 
-# Hi 👋, I'm Yonoor
+**Design Concept:**
+Dark Luxury × Anime Aesthetic × Modern Developer Identity.
 
-### App Developer | Software Development & Technology
+**Visual Identity:**
+- Use a sophisticated black and deep purple color palette.
+- Feature Gabriel Agreste from Miraculous Ladybug as the main visual inspiration.
+- Include a cinematic anime-style banner featuring Gabriel Agreste, with his facial details obscured by shadows.
+- Create an elegant, mysterious and premium atmosphere.
+- Make the design visually balanced and professional.
 
-Passionate about software development, building digital solutions, and turning ideas into useful products.
+**Header:**
+- Centered presentation.
+- Main title: "Hi 👋, I'm Yonoor"
+- Subtitle: "App Developer | Software Development & Technology"
+- A short, elegant introduction about technology and software development.
 
-</div>
+**About Me:**
+- Passionate about software development and technology.
+- Interested in mobile and web development.
+- Focused on continuous learning and professional growth.
+- Enjoy building useful digital solutions.
 
----
+**Tech Stack:**
+Display technology icons using skillicons.dev:
+Flutter, Dart, Android Studio, Kotlin, Java, HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Git, GitHub and VS Code.
 
-## 👨‍💻 About Me
+**Layout Requirements:**
+- Use centered sections and elegant separators.
+- Include the Gabriel Agreste artwork prominently without overwhelming the content.
+- Use clean Markdown and supported HTML.
+- Make the README responsive and visually appealing on GitHub.
+- Keep the content concise and professional.
 
-- 🚀 Passionate about technology and software development.
-- 📱 Interested in mobile application development.
-- 🌐 Exploring modern web technologies and development.
-- 💡 Enjoy turning creative ideas into practical digital solutions.
-- 📚 Continuously learning and improving my technical skills.
-- 🎯 Focused on professional growth and building reliable, user-friendly solutions.
+**Restrictions:**
+- Do not mention personal applications or projects.
+- Do not include contact information.
+- Do not include GitHub statistics.
+- Do not invent experience or achievements.
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin,java,html,css,js,ts,react,nextjs,tailwind,git,github,vscode" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💻 Technology • Creativity • Innovation
-
-</div>
+**Final Output:**
+Provide the complete README.md in one Markdown code block, ready to publish on GitHub.
